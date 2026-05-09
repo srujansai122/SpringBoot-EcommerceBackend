@@ -1,0 +1,13 @@
+package com.microservices.Ecommerce.dtos;
+
+import com.microservices.Ecommerce.UserRole;
+import lombok.Data;
+
+@Data
+public class UserRequest {
+    String firstName;
+    String lastName;
+    String email;
+    String phone;
+    AddressDTO address;
+}
